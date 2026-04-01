@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group Stage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>  
+    <h1>Group Stage</h1>
+    <!--플레이어 추가 시작-->
+    <form class="player-form" id="player-form">
+        <div>
+            <label for="player-name">Player Name:</label>
+            <input type="text" id="player-name" required>
+        </div>
+        <div>
+            <label for="player-image">Player Image URL:</label>
+            <input type="url" id="player-image">
+        </div>
+        <button type="submit">Add Player</button>
+    </form>
+    <!--플레이어 추가 끝-->
+    <div class="player-list" id="player-list"></div>
+    <button id="start-game">Start Game</button>
+    <div class="group-stage" id="group-stage">
+        <!--그룹 스테이지. 그룹, 플레이어 목록이 들어갈 자리-->
+    </div>
+    <div id="tables-container">
+        <!--각 조별 표가 추가될 자리-->
+    </div>
+    <div id="match-container">
+        <!--경기 정보가 표시될 자리-->
+    </div>
+
+    <div id="playoffs-container">
+        <h2>Playoffs</h2>
+        <div id="playoffs-results-container" class="brkts-round-body">
+            <div class="round" id="roundOf12">
+                <h2>Round of 12</h2>
+                <div class="matches"></div>
+            </div>
+            <div class="round" id="quarterFinals">
+                <h2>quarter Finals</h2>
+                <div class="matches"></div>
+            </div>
+            <div class="round" id="semiFinals">
+                <h2>Semi Finals</h2>
+                <div class="matches"></div>
+            </div>
+            <div class = "round" id="thirdPlace">
+                <h2>Third Place</h2>
+                <div class="matches"></div>
+            </div>
+            <div class = "round" id="finals">
+                <h2>Finals</h2>
+                <div class="matches"></div>
+            </div>
+        </div>
+
+        <div id="playoffs-match-container">
+            <!--이상형 월드컵을 진행할 자리-->
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

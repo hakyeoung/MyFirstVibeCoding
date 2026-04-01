@@ -1,0 +1,16 @@
+1. 플레이어 추가
+
+player-form에서 진행
+플레이어 이름과 사진을 입력받음
+그러고 나서는 Add Player에서 submit이 진행됨
+
+form에서 submit이 진행됐을때,
+플레이어 이름과 이미지를 players라는 배열에 저장하고 localstorage에 저장함
+그러고 나서 기존에 입력창을 초기화시켜줌
+
+그 이후 updatePlayerList가 실행되면서 출전 가능한 플레이어를 새롭게 보여줌
+
+
+2. updatePlayerList
+
+유저가 추가되었을 때 일단 초기화 후, 추가된 사람까지 새롭게 추가된 리스트를 보여줌

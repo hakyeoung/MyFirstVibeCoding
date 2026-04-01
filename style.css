@@ -1,0 +1,423 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    color: #333;
+}
+
+.player-form {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.player-form div {
+    margin-bottom: 15px;
+}
+
+.player-form label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.player-form input {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.player-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.player-form button:hover {
+    background-color: #218838;
+}
+
+
+.player-list {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.player-list div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.player-list img {
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.player-list label {
+    flex-grow: 1;
+}
+
+
+.group-stage {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.group-stage .player {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.group-stage img {
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+
+#tables-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+table th {
+    background-color: #f8f9fa;
+}
+
+.match-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.player-card {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.player-card .player-side {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    color: #fff;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.player-card .player-side button {
+    width: 100px;
+    margin: 5px;
+    padding: 10px;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.player-card .player-side button:hover {
+    background-color: #0056b3;
+}
+
+#start-game {
+    display: block;
+    width: 200px;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: #ffc107;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+}
+
+#start-game:hover {
+    background-color: #e0a800;
+}
+
+.rank.qualified {
+    background-color: green;
+    color: white;
+}
+
+.rank.eliminated {
+    background-color: red;
+    color: white;
+}
+
+.match {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.player {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    margin: 0 10px;
+}
+
+.player img {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.player span {
+    font-size: 0.9em;
+}
+
+
+
+.player-side {
+    width: 45vw;
+    height: 45vw;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px black;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+#results {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#results h2 {
+    margin-bottom: 10px;
+}
+
+#results div{
+    margin: 5px 0;
+}
+
+#playoffs-container {
+    display: none;
+}
+
+#playoffs-bracket {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+#playoffs-match-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.round {
+    flex: 1;
+    margin: 0 10px;
+}
+
+.round h2 {
+    text-align: center;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.matches {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.match {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px 0;
+    width: 200px;
+    text-align: center;
+    position: relative;
+    background-color: #f9f9f9;
+}
+
+.match::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: -10px;
+    width: 20px;
+    height: 1px;
+    background-color: #ccc;
+}
+
+.match:last-child::after {
+    display: none;
+}
+
+
+
+
+.brkts-bracket-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.brkts-round-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.brkts-match {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px 0;
+    width: 200px;
+    text-align: center;
+}
+
+#playoffs-match-container .brkts-match {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px 0;
+    width: 100%;
+    text-align: center;
+}
+
+.brkts-match-header {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.brkts-match-body {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.brkts-player {
+    flex: 1;
+    padding: 5px;
+}
+
+.brkts-player-name {
+    display: block;
+    font-weight: bold;
+}
+
+#playoffs-match-container .brkts-player {
+    width: 45vw;
+    height: 45vw;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column; /* 요소들을 세로로 정렬 */
+    justify-content: flex-end; /* 버튼을 아래쪽에 위치 */
+    align-items: center; /* 가운데 정렬 */
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px black;
+    padding: 5px;
+    box-sizing: border-box;
+    margin: 0; /* 요소들 간의 간격 제거 */
+    position: relative; /* 자식 요소의 위치를 조정하기 위해 필요 */
+}
+
+#playoffs-match-container .brkts-player img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* 이미지가 부모 요소의 크기에 맞게 조정되도록 설정 */
+    position: absolute; /* 이미지의 위치를 절대 위치로 설정 */
+    top: 0;
+    left: 0;
+    z-index: 1; /* 이미지의 z-index 설정 */
+}
+
+#playoffs-match-container .brkts-player span,
+#playoffs-match-container .brkts-player button {
+    z-index: 2; /* 텍스트와 버튼의 z-index 설정 */
+    position: relative; /* z-index가 적용되도록 설정 */
+}
+
+#playoffs-match-container .brkts-player button {
+    margin-top: auto; /* 버튼을 아래쪽에 위치 */
+    width: 80%; /* 버튼 너비 조정 */
+    padding: 10px; /* 버튼 패딩 조정 */
+    background-color: rgba(0, 0, 0, 0.5); /* 버튼 배경색 조정 */
+    color: white; /* 버튼 텍스트 색상 */
+    border: none; /* 버튼 테두리 제거 */
+    cursor: pointer; /* 커서 모양 변경 */
+}
+
+button {
+    margin-top: 5px;
+    padding: 5px 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
